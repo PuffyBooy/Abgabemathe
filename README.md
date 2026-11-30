@@ -122,3 +122,7 @@ TEST_DB_DSN='mysql:host=127.0.0.1;dbname=test;charset=utf8mb4' TEST_DB_USER=… 
 | `public/core.js` | Erkennt Beispiele aus der Eingabe (`2.16abc` …) |
 | `public/common.js`, `style.css` | Gemeinsame Funktionen und Aussehen |
 | `demo/demo.js` | Nachbau der API im Browser für die GitHub-Pages-Demo |
+
+## License
+
+[MIT](LICENSE) © 2026 Alexander Höbe
